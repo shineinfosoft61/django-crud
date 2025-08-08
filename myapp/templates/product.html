@@ -1,0 +1,16 @@
+{% extends "index.html" %}
+{% block start %}
+
+<div class="content-section col-md-8 col-md-offset-2">
+    <form method="POST" enctype="multipart/form-data">
+
+        <!-- Security token -->
+        {% csrf_token %}
+    
+        <!-- Using the formset -->
+        {{ form.as_p }}
+        
+        <input type="submit" value="Submit">
+    </form>
+</div>
+{% endblock start %}
